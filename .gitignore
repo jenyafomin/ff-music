@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.*
+*.key
+config/secrets*
+
+# Media (большие бинарники — храним вне git или через LFS)
+content/music/*
+content/videos/*
+content/covers/*
+!content/**/.gitkeep
+!content/**/README.md
+
+# OS / editor
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+.venv/
+node_modules/
